@@ -1,0 +1,215 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Style for the body */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    line-height: 1.6;
+    background: #f5f7fa;
+    color: #333;
+}
+
+/* HEADER */
+header {
+    background: #2c3e50;
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Navigation */
+nav {
+    background: #34495e;
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 15px 20px;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background: #1abc9c;
+    color: #fff;
+}
+
+/* Main content */
+main {
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Footer */
+footer {
+    background: #2c3e50;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    position: relative;
+    width: 100%;
+    bottom: 0;
+    margin-top: 20px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        margin: 10px 0;
+    }
+}
+
+/* Specific styles for the donation form */
+.donation-form {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #ecf0f1;
+    border-radius: 8px;
+}
+
+.donation-form h2 {
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+.donation-form label {
+    display: block;
+    margin-bottom: 5px;
+    color: #34495e;
+}
+
+.donation-form input,
+.donation-form select {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #bdc3c7;
+    border-radius: 4px;
+}
+
+.donation-form button {
+    background: #1abc9c;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.donation-form button:hover {
+    background: #16a085;
+}
+
+/* Specific styles for the program pages */
+.program-section {
+    margin-bottom: 30px;
+}
+
+.program-section h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.program-section p {
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+.program-section img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/* Specific styles for the about page */
+.about-section {
+    margin-bottom: 30px;
+}
+
+.about-section h2 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+.about-section img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+/*content */
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/*card */
+.card {
+    background: #ecf0f1;
+    border-radius: 10px;
+    padding: 20px 0;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #34495e;
+    margin-bottom: 10px;
+}
+
+.card img {
+    max-width: 100%;
+    border-radius: 8px;
+    margin-top: 10px;
+}
+
+button {
+    background: #27ae60;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+    display: inline-block;
+    margin-top: 15px;
+}
+
+button:hover {
+    background: #219150;
+}
